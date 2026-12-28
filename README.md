@@ -30,8 +30,9 @@ Java와 Spring으로 백엔드를 개발합니다. 최근에는 AI 에이전트�
   Java · Spring Boot · MySQL · AWS S3 기반의 동아리 관리·커뮤니티 팀 프로젝트
 - [InBody Analysis](https://github.com/PLZGET/inbody-analysis-project)<br>
   React · FastAPI · LangGraph로 구현한 인바디 분석 웹 애플리케이션
-- [탈출 마스터](https://github.com/PLZGET/runAgent)<br>
-  Next.js · FastAPI 기반의 퇴사 타이밍 분석·공고 추천 해커톤 MVP
+- [bizmeka-mail-mcp · 비즈메카 메일 MCP](https://github.com/PLZGET/bizmeka-mail-mcp)<br>
+  Claude Code·Codex에서 비즈메카 메일을 검색·요약하고 답장 초안을 저장하는 MCP 서버<br>
+  Python · MCP · IMAP
 
 <details>
 <summary>청도 농가 AI 사무장 화면 보기</summary>
