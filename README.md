@@ -2,8 +2,6 @@
 
 <samp>BACKEND DEVELOPER</samp>
 
-Java와 Spring으로 백엔드를 개발합니다. 최근에는 AI 에이전트로 주문·정산 같은 반복 업무를 연결하는 서비스를 만들고 있습니다.
-
 [GitHub 프로젝트](https://github.com/PLZGET?tab=repositories) · [개인 블로그](https://zero1999.tistory.com/)
 
 ---
@@ -33,7 +31,6 @@ Java와 Spring으로 백엔드를 개발합니다. 최근에는 AI 에이전트�
   Cloudflare Workers · D1 · R2
 - [bizmeka-mail-mcp · 비즈메카 메일 MCP](https://github.com/PLZGET/bizmeka-mail-mcp)<br>
   Claude Code·Codex에서 비즈메카 메일을 검색·요약하고 답장 초안을 저장하는 MCP 서버<br>
-  **개선** · 헤더 캐시로 반복 제목 검색 [8.1초 → 0.6초](https://github.com/PLZGET/bizmeka-mail-mcp/issues/2)<br>
   Python · MCP · IMAP
 - [InBody Analysis](https://github.com/PLZGET/inbody-analysis-project)<br>
   인바디 결과를 분석하는 웹 애플리케이션<br>
