@@ -10,29 +10,34 @@ Java와 Spring으로 백엔드를 개발합니다. 최근에는 AI 에이전트�
 
 ### 수상 이력
 
-**🏆Trip-Pups Pick Award** [Guess & Go](https://github.com/PLZGET/codebase-revival-ramp)<br>
+**🏆 Trip-Pups Pick Award** — Guess & Go<br>
 [Korea Local Marketing Hackathon 2026](https://hackon.kr/e/002e1704) · 2026.11.21
 
-**🏆대구한의대학교 총장상** — [청도 농가 AI 사무장](https://github.com/PLZGET/cheongdo-ai-samujang)<br>
+**🏆 대구한의대학교 총장상** — [청도 농가 AI 사무장](https://github.com/PLZGET/cheongdo-ai-samujang)<br>
 [2026 청도 바이브코딩 해커톤](https://github.com/hackersground-kr/hackathon-cheongdo) · 2026.11.05
 
-**🏆Trip-Pups Global Explorer Award** — [BoothBites](https://github.com/PLZGET/boothbites)<br>
+**🏆 Trip-Pups Global Explorer Award** — [BoothBites](https://github.com/PLZGET/boothbites)<br>
 [Hello World AI 해커톤](https://hackon.kr/e/1a32b615) · 2026.10.31
 
 ### 프로젝트
 
+- [ClubHub · 동아리 관리 플랫폼](https://github.com/KDT-Club/backend)<br>
+  동아리 가입·운영·커뮤니티를 지원하는 팀 프로젝트의 Spring Boot 백엔드<br>
+  **담당** · 회원가입과 세션 로그인, 동아리 가입 신청 API, S3 Presigned URL 이미지 업로드<br>
+  Java 17 · Spring Boot · Spring Security · JPA · MySQL · AWS S3
 - [청도 농가 AI 사무장](https://github.com/PLZGET/cheongdo-ai-samujang)<br>
   카카오톡 주문·입금 문자를 정리하고, 사용자 승인 후 장부·재고·출고 CSV로 연결하는 농가 업무 앱<br>
   GitHub Copilot SDK · Microsoft Agent Framework · FastAPI · React · Azure
 - [BoothBites · 부스바이트](https://github.com/PLZGET/boothbites)<br>
-  Cloudflare Workers · D1 · R2 기반의 AI 한·영 메뉴 등록·QR 주문 서비스
-- [ClubHub · 동아리 관리 플랫폼](https://github.com/KDT-Club)<br>
-  Java · Spring Boot · MySQL · AWS S3 기반의 동아리 관리·커뮤니티 팀 프로젝트
-- [InBody Analysis](https://github.com/PLZGET/inbody-analysis-project)<br>
-  React · FastAPI · LangGraph로 구현한 인바디 분석 웹 애플리케이션
+  외국인 여행자와 축제 부스를 위한 AI 한·영 메뉴 등록·QR 주문 서비스<br>
+  Cloudflare Workers · D1 · R2
 - [bizmeka-mail-mcp · 비즈메카 메일 MCP](https://github.com/PLZGET/bizmeka-mail-mcp)<br>
   Claude Code·Codex에서 비즈메카 메일을 검색·요약하고 답장 초안을 저장하는 MCP 서버<br>
+  **개선** · 헤더 캐시로 반복 제목 검색 [8.1초 → 0.6초](https://github.com/PLZGET/bizmeka-mail-mcp/issues/2)<br>
   Python · MCP · IMAP
+- [InBody Analysis](https://github.com/PLZGET/inbody-analysis-project)<br>
+  인바디 결과를 분석하는 웹 애플리케이션<br>
+  React · FastAPI · LangGraph
 
 <details>
 <summary>청도 농가 AI 사무장 화면 보기</summary>
